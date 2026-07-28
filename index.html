@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang='ru'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<title>Для Сони ❤️</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ffb6d5,#fff0f6);overflow:hidden}
+header{padding:20px;text-align:center;font-size:36px;color:#fff;background:#ff4f9a;font-weight:bold}
+.slide{display:none;height:calc(100vh - 90px);padding:20px;box-sizing:border-box;justify-content:center;align-items:center;flex-direction:column;text-align:center}
+.active{display:flex;animation:fade 1s}
+.card{background:rgba(255,255,255,.6);backdrop-filter:blur(10px);padding:20px;border-radius:20px;max-width:800px}
+img{width:320px;border-radius:18px;box-shadow:0 8px 20px #0004}
+h2{color:#ff2d7a} p{font-size:19px;line-height:1.6}
+.nav{position:fixed;bottom:15px;left:50%;transform:translateX(-50%)}
+button{padding:10px 16px;border:none;border-radius:10px;background:#ff4f9a;color:#fff;margin:4px;cursor:pointer}
+.heart{position:fixed;color:#ff4f9a;animation:up 7s linear infinite}
+@keyframes fade{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:scale(1)}}
+@keyframes up{from{transform:translateY(100vh)}to{transform:translateY(-120vh)}}
+</style>
+<style>
+@media (max-width:430px){
+header{font-size:28px;padding:16px}
+.card{max-width:92vw;padding:16px}
+img{width:85vw;max-width:320px}
+p{font-size:17px}
+button{padding:9px 12px;font-size:15px}
+}
+</style>
+</head><body>
+<header>❤️ Для Сони ❤️</header>
+<section class='slide active' id='s1'><div class='card'><h2>Страница 1</h2><img src='1.jpg'><p>Этот небольшой сайт сделан специально для тебя. Мне хотелось собрать здесь тёплые слова и фотографии, чтобы каждый раз при открытии этой страницы появлялась улыбка.</p></div></section><section class='slide ' id='s2'><div class='card'><h2>Страница 2</h2><img src='2.jpg'><p>Когда смотришь на тебя, мир кажется немного ярче. Ты умеешь делать обычный день особенным своей добротой и искренностью.</p></div></section><section class='slide ' id='s3'><div class='card'><h2>Страница 3</h2><img src='3.jpg'><p>Мне нравится, что ты остаёшься собой. Именно это делает тебя по‑настоящему особенной.</p></div></section><section class='slide ' id='s4'><div class='card'><h2>Страница 4</h2><img src='4.jpg'><p>Спасибо за хорошие моменты и эмоции. Они остаются в памяти надолго.</p></div></section><section class='slide ' id='s5'><div class='card'><h2>Страница 5</h2><img src='5.jpg'><p>Пусть каждый новый день приносит тебе счастье, улыбки и исполнение желаний.</p></div></section><section class='slide ' id='s6'><div class='card'><h2>Страница 6</h2><img src='6.jpg'><p>Иногда несколько добрых слов могут значить очень много. Поэтому этот сайт — маленький подарок для тебя.</p></div></section><section class='slide ' id='s7'><div class='card'><h2>Страница 7</h2><img src='7.jpg'><p>Надеюсь, что каждый раз, когда ты будешь видеть эти фотографии, у тебя будет хорошее настроение.</p></div></section><section class='slide ' id='s8'><div class='card'><h2>Страница 8</h2><img src='8.jpg'><p>Спасибо, что ты есть. Желаю тебе всегда улыбаться, мечтать и быть счастливой. ❤️</p></div></section><div class='nav'><button onclick='go(0)'>1</button><button onclick='go(1)'>2</button><button onclick='go(2)'>3</button><button onclick='go(3)'>4</button><button onclick='go(4)'>5</button><button onclick='go(5)'>6</button><button onclick='go(6)'>7</button><button onclick='go(7)'>8</button></div><script>let c=0,s=[...document.querySelectorAll('.slide')];function go(n){s[c].classList.remove('active');c=(n+s.length)%s.length;s[c].classList.add('active')}setInterval(()=>go(c+1),5000);for(let i=0;i<35;i++){let h=document.createElement('div');h.className='heart';h.innerHTML='❤';h.style.left=Math.random()*100+'vw';h.style.fontSize=(10+Math.random()*25)+'px';h.style.animationDelay=Math.random()*7+'s';document.body.appendChild(h);}</script></body></html>
